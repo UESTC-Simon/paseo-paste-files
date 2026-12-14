@@ -1,0 +1,14 @@
+{
+  "id": "paste-files",
+  "name": "Paste files",
+  "description": "Attach files to a Paseo message by pasting them into the composer.",
+  "translations": {
+    "zh-CN": {
+      "name": "粘贴上传文件",
+      "description": "在 Paseo 输入框中粘贴复制的文件，将其添加为消息附件。"
+    }
+  },
+  "requirements": {
+    "paseo": ">=0.17.3"
+  }
+}
